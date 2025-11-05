@@ -1,5 +1,8 @@
 [project]
-authors = [{name = "hawayany", email = "hellenhawayany@alu.ufc.br"}]
+authors = [
+    {name = "hellen hawayany", email = "hellenhawayany@alu.ufc.br"},
+    {name="iury simoes-sousa", email="iury@whoi.edu"}
+]
 dependencies = []
 name = "nbc"
 requires-python = ">= 3.11"
@@ -8,6 +11,9 @@ version = "0.1.0"
 [build-system]
 build-backend = "hatchling.build"
 requires = ["hatchling"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
 
 [tool.pixi.workspace]
 channels = ["conda-forge"]
@@ -29,3 +35,4 @@ h5netcdf = ">=1.6.4,<2"
 jupyterlab = ">=4.4.7,<5"
 ipykernel = ">=6.30.1,<7"
 dask = ">=2025.9.1,<2026"
+ipywidgets = ">=8.1.8,<9"
